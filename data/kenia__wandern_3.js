@@ -1,0 +1,1 @@
+var json_kenia__wandern_3 = {"type":"FeatureCollection","name":"kenia__wandern_3","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1"},"geometry":{"type":"LineString","coordinates":[[36.774901512095497,2.144740547862524],[36.826554379619751,2.140316252776234]]}}]}

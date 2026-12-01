@@ -1,0 +1,1 @@
+var json_quator_5 = {"type":"FeatureCollection","name":"quator_5","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1"},"geometry":{"type":"LineString","coordinates":[[33.5,0.0],[42.0,0.0]]}}]}
